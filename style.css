@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #e0f7fa, #fce4ec);
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+}
+
+.header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* SECTIONS */
+.section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+    color: #6a11cb;
+    margin-bottom: 12px;
+}
+
+/* SKILLS */
+.skills {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills li {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* PROJECTS */
+.project h3 {
+    color: #2575fc;
+    margin-bottom: 5px;
+}
+
+.project p {
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+.footer {
+    background: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
